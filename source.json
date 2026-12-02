@@ -1,6 +1,16 @@
 {
   "owner": "OctopusDeploy",
   "repo": "install-octopus-cli-action",
-  "version": "",
-  "url": "https://github.com/OctopusDeploy/install-octopus-cli-action"
+  "version": "v4.1.3",
+  "commit_sha": "2a224fb8bbef085623b705d72055b2d6e5dec56c",
+  "url": "https://github.com/OctopusDeploy/install-octopus-cli-action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/OctopusDeploy/install-octopus-cli-action/v4.1.3/sha256-ddb6ad577c1d1032021836b58438c0f962207e0c0d25bff872e4cc2e9fe3856b.tar.gz",
+    "sha256": "ddb6ad577c1d1032021836b58438c0f962207e0c0d25bff872e4cc2e9fe3856b",
+    "size_bytes": 215723
+  }
 }
